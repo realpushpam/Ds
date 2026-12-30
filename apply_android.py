@@ -19,7 +19,8 @@ if "qt_finalize_target" not in s:
 if(ANDROID)
 	set_target_properties(${EXE_NAME} PROPERTIES
 		QT_ANDROID_PACKAGE_SOURCE_DIR "${CMAKE_SOURCE_DIR}/android"
-		QT_ANDROID_MIN_SDK_VERSION 28)
+		QT_ANDROID_MIN_SDK_VERSION 28
+		QT_ANDROID_EXTRA_LIBS "${Python3_LIBRARY}")
 endif()
 qt_finalize_target(${EXE_NAME})
 """, encoding="utf-8")
